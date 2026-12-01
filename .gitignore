@@ -1,0 +1,17 @@
+# build output
+build/
+*.elf
+*.nro
+*.nacp
+*.nso
+*.pfs0
+*.map
+*.lst
+test_calib
+
+# local planning notes
+task_plan.md
+notes.md
+
+.DS_Store
+__pycache__/
